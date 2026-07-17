@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gema Kota 2026</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo-link">
+                <img src="logo gk.png" alt="Logo GK" class="logo-img">
+            </a>
+            <nav class="nav-menu">
+                <a href="#line-up">LINE-UP</a>
+                <a href="#ticket">TICKET</a>
+                <a href="#shop">SHOP</a>
+                <button class="btn-beli-tiket" onclick="beliTiketCepat()">BELI TIKET</button>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero-section">
+        <div class="hero-content">
+            <h1 class="hero-title">GEMA KOTA</h1>
+            <p class="hero-subtitle">Rasai tenaga muzik tempatan terbesar tahun ini.</p>
+            
+            <div class="countdown-container">
+                <div class="countdown-box">
+                    <span id="days" class="time-num">60</span>
+                    <span class="time-label">Days</span>
+                </div>
+                <div class="countdown-box">
+                    <span id="hours" class="time-num">20</span>
+                    <span class="time-label">Hours</span>
+                </div>
+                <div class="countdown-box">
+                    <span id="minutes" class="time-num">41</span>
+                    <span class="time-label">Minutes</span>
+                </div>
+                <div class="countdown-box">
+                    <span id="seconds" class="time-num">08</span>
+                    <span class="time-label">Seconds</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="line-up" class="lineup-section">
+        <div class="container">
+            <div class="lineup-grid">
+                <div class="artist-card">
+                    <div class="artist-img-wrapper">
+                        <img src="hujan.jpg" alt="Hujan" class="artist-img">
+                    </div>
+                    <h3>HUJAN</h3>
+                </div>
+                <div class="artist-card">
+                    <div class="artist-img-wrapper">
+                        <img src="masdo.jpg" alt="Masdo" class="artist-img">
+                    </div>
+                    <h3>MASDO</h3>
+                </div>
+                <div class="artist-card">
+                    <div class="artist-img-wrapper">
+                        <img src="insomniacks.jpg" alt="Insomniacks" class="artist-img">
+                    </div>
+                    <h3>INSOMNIACKS</h3>
+                </div>
+                <div class="artist-card">
+                    <div class="artist-img-wrapper">
+                        <img src="sog.jpg" alt="SOG" class="artist-img">
+                    </div>
+                    <h3>SOG</h3>
+                </div>
+                <div class="artist-card">
+                    <div class="artist-img-wrapper">
+                        <img src="dukes.jpg" alt="Dukes" class="artist-img">
+                    </div>
+                    <h3>DUKES</h3>
+                </div>
+                <div class="artist-card">
+                    <div class="artist-img-wrapper">
+                        <img src="tts.jpg" alt="Teh Tarik Senja" class="artist-img">
+                    </div>
+                    <h3>TEH TARIK SENJA</h3>
+                </div>
+                <div class="artist-card">
+                    <div class="artist-img-wrapper">
+                        <img src="fynn jamal.jpg" alt="Fynn Jamal" class="artist-img">
+                    </div>
+                    <h3>FYNN JAMAL</h3>
+                </div>
+                <div class="artist-card">
+                    <div class="artist-img-wrapper">
+                        <img src="fugo.jpg" alt="Fugo" class="artist-img">
+                    </div>
+                    <h3>FUGO</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="ticket" class="ticket-section">
+        <div class="container">
+            <div class="day-row">
+                <div class="day-label">DAY 1</div>
+                <div class="ticket-grid">
+                    <div class="ticket-info">Early Bird (Free Standing) - RM 90</div>
+                    <div class="ticket-info">Tier 1 (Seating) - RM 150 - RM 180</div>
+                    <div class="ticket-info">Early Bird (Standard Seating) - RM 110</div>
+                    <div class="ticket-info">VIP / PREMIUM - RM 250 - RM 300</div>
+                </div>
+            </div>
+            <div class="day-row">
+                <div class="day-label">DAY 2</div>
+                <div class="ticket-grid">
+                    <div class="ticket-info">Early Bird (Free Standing) - RM 100</div>
+                    <div class="ticket-info">Tier 1 (Seating) - RM 160 - RM 190</div>
+                    <div class="ticket-info">Early Bird (Standard Seating) - RM 115</div>
+                    <div class="ticket-info">VIP / PREMIUM - RM 270 - RM 315</div>
+                </div>
+            </div>
+            <div class="day-row">
+                <div class="day-label">DAY 3</div>
+                <div class="ticket-grid">
+                    <div class="ticket-info">Early Bird (Free Standing) - RM 120</div>
+                    <div class="ticket-info">Tier 1 (Seating) - RM 190 - RM 205</div>
+                    <div class="ticket-info">Early Bird (Standard Seating) - RM 135</div>
+                    <div class="ticket-info">VIP / PREMIUM - RM 300 - RM 325</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="shop" class="shop-section">
+        <div class="shop-wrapper">
+            <div class="products-container">
+                <div class="product-card" data-id="1" data-name="INSOMNIACKS GUITAR PICK" data-price="30.00">
+                    <div class="product-img-box">
+                        <img src="guitarpick insomniacks.png" alt="Guitar Pick" class="product-img">
+                    </div>
+                    <h4 class="prod-title">INSOMNIACKS GUITAR PICK</h4>
+                    <p class="prod-price">RM 30</p>
+                    <div class="qty-controls">
+                        <button class="btn-qty" onclick="adjustQty(1, -1)">-</button>
+                        <span id="qty-1" class="qty-num">1</span>
+                        <button class="btn-qty" onclick="adjustQty(1, 1)">+</button>
+                    </div>
+                    <button class="btn-add-cart" onclick="addToCart(1)">ADD TO CART</button>
+                </div>
+
+                <div class="product-card" data-id="2" data-name="INSOMNIACKS HOODIE" data-price="175.00">
+                    <div class="product-img-box">
+                        <img src="hoodie insomniacks.png" alt="Hoodie" class="product-img">
+                    </div>
+                    <h4 class="prod-title">INSOMNIACKS HOODIE</h4>
+                    <p class="prod-price">RM 160 - RM 190</p>
+                    <div class="qty-controls">
+                        <button class="btn-qty" onclick="adjustQty(2, -1)">-</button>
+                        <span id="qty-2" class="qty-num">1</span>
+                        <button class="btn-qty" onclick="adjustQty(2, 1)">+</button>
+                    </div>
+                    <button class="btn-add-cart" onclick="addToCart(2)">ADD TO CART</button>
+                </div>
+
+                <div class="product-card" data-id="3" data-name="HUJAN T-SHIRT" data-price="107.50">
+                    <div class="product-img-box">
+                        <img src="tshirt hujan.png" alt="Hujan T-Shirt" class="product-img">
+                    </div>
+                    <h4 class="prod-title">HUJAN T-SHIRT</h4>
+                    <p class="prod-price">RM 95 - RM 120</p>
+                    <div class="qty-controls">
+                        <button class="btn-qty" onclick="adjustQty(3, -1)">-</button>
+                        <span id="qty-3" class="qty-num">1</span>
+                        <button class="btn-qty" onclick="adjustQty(3, 1)">+</button>
+                    </div>
+                    <button class="btn-add-cart" onclick="addToCart(3)">ADD TO CART</button>
+                </div>
+
+                <div class="product-card" data-id="4" data-name="TEH TARIK SENJA STICKER PACK" data-price="8.00">
+                    <div class="product-img-box">
+                        <img src="sticker tts.png" alt="Sticker Pack" class="product-img">
+                    </div>
+                    <h4 class="prod-title">TEH TARIK SENJA STICKER PACK</h4>
+                    <p class="prod-price">RM 8</p>
+                    <div class="qty-controls">
+                        <button class="btn-qty" onclick="adjustQty(4, -1)">-</button>
+                        <span id="qty-4" class="qty-num">1</span>
+                        <button class="btn-qty" onclick="adjustQty(4, 1)">+</button>
+                    </div>
+                    <button class="btn-add-cart" onclick="addToCart(4)">ADD TO CART</button>
+                </div>
+
+                <div class="product-card" data-id="5" data-name="SOG TSHIRT" data-price="87.00">
+                    <div class="product-img-box">
+                        <img src="tshirt sog.png" alt="SOG T-Shirt" class="product-img">
+                    </div>
+                    <h4 class="prod-title">SOG TSHIRT</h4>
+                    <p class="prod-price">RM 75 - RM 99</p>
+                    <div class="qty-controls">
+                        <button class="btn-qty" onclick="adjustQty(5, -1)">-</button>
+                        <span id="qty-5" class="qty-num">1</span>
+                        <button class="btn-qty" onclick="adjustQty(5, 1)">+</button>
+                    </div>
+                    <button class="btn-add-cart" onclick="addToCart(5)">ADD TO CART</button>
+                </div>
+
+                <div class="product-card" data-id="6" data-name="MASDO LANYARD" data-price="25.00">
+                    <div class="product-img-box">
+                        <img src="lanyard masdo.png" alt="Masdo Lanyard" class="product-img">
+                    </div>
+                    <h4 class="prod-title">MASDO LANYARD</h4>
+                    <p class="prod-price">RM 25</p>
+                    <div class="qty-controls">
+                        <button class="btn-qty" onclick="adjustQty(6, -1)">-</button>
+                        <span id="qty-6" class="qty-num">1</span>
+                        <button class="btn-qty" onclick="adjustQty(6, 1)">+</button>
+                    </div>
+                    <button class="btn-add-cart" onclick="addToCart(6)">ADD TO CART</button>
+                </div>
+            </div>
+
+            <div class="order-summary-box">
+                <h3 class="summary-title">ORDER SUMMARY</h3>
+                <div id="cart-items" class="cart-items-list">
+                    <p class="empty-cart-msg">Your cart is empty.</p>
+                </div>
+
+                <hr class="summary-divider">
+
+                <div class="price-row">
+                    <span>Product Subtotal</span>
+                    <span id="subtotal">RM0.00</span>
+                </div>
+                <div class="price-row">
+                    <span>Shipping Subtotal</span>
+                    <span id="shipping">RM0.00</span>
+                </div>
+                <div class="price-row total-row">
+                    <strong>TOTAL</strong>
+                    <strong id="total-price">RM0.00</strong>
+                </div>
+                <small class="tax-info">SST included, where applicable.</small>
+
+                <div class="payment-method-container">
+                    <p class="payment-label">Payment Method</p>
+                    <label class="payment-option">
+                        <span>Cash On Delivery</span>
+                        <input type="radio" name="payment" value="COD" checked>
+                    </label>
+                    <label class="payment-option">
+                        <span>Online Banking</span>
+                        <input type="radio" name="payment" value="Online Banking">
+                    </label>
+                    <label class="payment-option">
+                        <span>Add credit/debit card</span>
+                        <input type="radio" name="payment" value="Card">
+                    </label>
+                    <label class="payment-option">
+                        <span>Apple Pay</span>
+                        <input type="radio" name="payment" value="Apple Pay">
+                    </label>
+                </div>
+
+                <button class="btn-place-order" onclick="placeOrder()">PLACE ORDER</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer-section">
+        <div class="footer-content">
+            <div class="feedback-form">
+                <div class="form-group">
+                    <label for="email-input">Enter your email...</label>
+                    <input type="email" id="email-input" placeholder="contoh.haha@email.com">
+                </div>
+                <div class="form-group">
+                    <label for="feedback-input">Feedback...</label>
+                    <textarea id="feedback-input" rows="4" placeholder="Write your feedback here..."></textarea>
+                </div>
+                <button class="btn-submit-feedback" onclick="submitFeedback()">SUBMIT YOUR FEEDBACK</button>
+            </div>
+            
+            <div class="footer-logo-container">
+                <img src="logo gk.png" alt="Logo GK" class="footer-logo-img">
+                <p class="copyright">© 2026 GEMA KOTA. ALL RIGHTS RESERVED</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
